@@ -8,13 +8,17 @@
     "start": "node server.js",
     "dev": "node --watch server.js",
     "test": "node test-server.js",
-    "client": "node mcp-client.js"
+    "client": "node mcp-client.js",
+    "sse": "node sse-server.js",
+    "sse-client": "node sse-client.js",
+    "sse-test": "node sse-client.js test"
   },
   "keywords": ["mcp", "model-context-protocol", "server", "poc"],
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^0.5.0"
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "node-fetch": "^3.3.2"
   },
   "engines": {
     "node": ">=18.0.0"
